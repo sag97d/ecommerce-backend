@@ -133,7 +133,7 @@ Access protected endpoints
 
 ## 👨‍💻 Author
 
-**[Your Full Name]**
-- GitHub: [@your_username](https://github.com/your_username)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
-- Email: your@email.com
+**[SAGAR DEV]**
+- GitHub: [@sag97d](https://github.com/sag97d) 
+- LinkedIn: [Sagar_Dev](https://www.linkedin.com/in/sag-dev/)
+- Email: sagardev93342@gmail.com
