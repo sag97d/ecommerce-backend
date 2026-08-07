@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Local environment config (contains DB password and JWT secret)
+application-local.yaml
+
+# OS files
+.DS_Store
+Thumbs.db
